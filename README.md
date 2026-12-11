@@ -15,7 +15,6 @@ I take a business's requirements, build the site or the system, put it online on
 | [al-mohamedy](https://github.com/maherii097-ui/al-mohamedy) | Grills restaurant site with an admin panel for the menu, offers and orders. |
 | [crunchera-demo](https://github.com/maherii097-ui/crunchera-demo) | Fast-food ordering demo: menu, cart, order tracking, and an admin panel. |
 | [elan](https://github.com/maherii097-ui/elan) | Men's clothing store with a dashboard for products, sizes and colours, stock, orders, customers and reports. |
-| [White-House](https://github.com/maherii097-ui/White-House) | Maison Lumiere, an Arabic wedding-dress boutique site: collections, gallery, wishlist, appointment requests. |
 | [Project](https://github.com/maherii097-ui/Project) | .NET console app for descriptive statistics: mean, median, mode, variance, quartiles, IQR outliers. |
 
 ## Elsewhere
